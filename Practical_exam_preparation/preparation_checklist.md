@@ -31,7 +31,7 @@ In the checklist below, you can find important topics and tasks that you should 
 - [ ] I can create classifiers and regressors using scikit-learn, such as Decision Trees, Random Forest, MLP, XGBoost
 - [ ] I can preprocess data for training Machine Learning models, such as scaling features and encoding categorical variables
 - [ ] I can train a model
-- [ ] I can evaluate a model using metrics such as accuracy, precision, recall and log loss for classification tasks, and mean absolute error (MAE), mean squared error (MSE) for regression tasks
+- [ ] I can evaluate a model using metrics such as accuracy and log loss for classification tasks, and mean absolute error (MAE), mean squared error (MSE) for regression tasks
 - [ ] I can perform hyperparameter tuning using techniques such as Grid Search
 - [ ] I can interpret model results from a socio-technical perspective
 
