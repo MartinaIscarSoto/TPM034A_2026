@@ -109,8 +109,8 @@ The course has five lab sessions. The lab sessions and answers will be available
 |  46  | Lab 1       | ✅ [Available](Lab_sessions/lab_session_01/lab_session_01.ipynb)| ✅ [Available](Lab_solutions/lab_session_01/lab_session_01.ipynb) |
 |  47  | Lab 2       | ✅ [Available](Lab_sessions/lab_session_02/lab_session_02.ipynb) | ✅ [Available](Lab_solutions/lab_session_02/lab_session_02.ipynb) |
 |  48  | Lab 3       | ✅ [Available](Lab_sessions/lab_session_03/lab_session_03.ipynb) | ✅ [Available](Lab_solutions/lab_session_03/lab_session_03.ipynb) |
-|  49  | Lab 4       | ✅ [Available](Lab_sessions/lab_session_04/lab_session_04.ipynb) | 08/12/2026 |
-|  50  | Lab 5       | 08/12/2026 | 09/12/2026 |
+|  49  | Lab 4       | ✅ [Available](Lab_sessions/lab_session_04/lab_session_04.ipynb) | ✅ [Available](Lab_solutions/lab_session_04/lab_session_04.ipynb) |
+|  50  | Lab 5       | ✅ [Available](Lab_sessions/lab_session_05/lab_session_05.ipynb) | ✅ [Available](Lab_solutions/lab_session_05/lab_session_05.ipynb) |
 
 ---
 
